@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { getMemberRatings } from "../api/ratings/get-member-ratings";
+import { getMemberRatings } from "../apis/ratings/get-member-ratings";
 import { useMeQuery } from "./use-me-query";
 
 export function getMemberRatingsQueryKey(memberId: number | undefined) {

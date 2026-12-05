@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { getFavorites } from "../api/favorites/get-favorites";
+import { getFavorites } from "../apis/favorites/get-favorites";
 import { useAuthStore } from "../stores/auth-store";
 
 export const FAVORITES_QUERY_KEY = ["favorites"] as const;

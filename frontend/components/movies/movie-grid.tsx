@@ -1,4 +1,4 @@
-import type { TmdbMovie } from '../../api/movies/models'
+import type { TmdbMovie } from '../../apis/movies/models'
 import MovieCard from './movie-card'
 
 // 넓은 화면에서 한 줄에 보이는 카드 수. 첫 줄 포스터는 화면에 바로 보이므로 미루지 않고 불러온다

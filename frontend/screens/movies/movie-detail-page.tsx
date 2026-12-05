@@ -3,7 +3,7 @@
 import { useQuery } from "@tanstack/react-query";
 import Image from "next/image";
 import Link from "next/link";
-import { getMovieDetail } from "../../api/movies/get-movie-detail";
+import { getMovieDetail } from "../../apis/movies/get-movie-detail";
 import { BookmarkButton } from "../../components/bookmark-button";
 import { RatingForm } from "../../components/movies/rating-form";
 import { getMovieDetailErrorMessage } from "../../utils/movies/get-movie-detail-error-message";

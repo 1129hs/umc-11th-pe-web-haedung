@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { createFavorite } from "../api/favorites/create-favorite";
-import { deleteFavorite } from "../api/favorites/delete-favorite";
-import type { Favorite } from "../api/favorites/models";
+import { createFavorite } from "../apis/favorites/create-favorite";
+import { deleteFavorite } from "../apis/favorites/delete-favorite";
+import type { Favorite } from "../apis/favorites/models";
 import { FAVORITES_QUERY_KEY } from "./use-favorites-query";
 
 // 등록 응답에 새 즐겨찾기가 담겨 오므로 다시 조회하지 않고 캐시를 직접 바꿔요.

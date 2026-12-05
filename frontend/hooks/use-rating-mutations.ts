@@ -1,8 +1,8 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { createRating } from "../api/ratings/create-rating";
-import { deleteRating } from "../api/ratings/delete-rating";
-import type { Rating } from "../api/ratings/models";
-import { updateRating } from "../api/ratings/update-rating";
+import { createRating } from "../apis/ratings/create-rating";
+import { deleteRating } from "../apis/ratings/delete-rating";
+import type { Rating } from "../apis/ratings/models";
+import { updateRating } from "../apis/ratings/update-rating";
 import { getMemberRatingsQueryKey } from "./use-my-ratings-query";
 
 // 등록·수정 응답에 최신 평점이 담겨 오므로 다시 조회하지 않고 캐시를 직접 바꿔요.

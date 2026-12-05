@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import type { TmdbMovie } from '../../api/movies/models'
+import type { TmdbMovie } from '../../apis/movies/models'
 import { getTmdbPosterUrl } from '../../utils/movies/tmdb-image'
 import { BookmarkButton } from '../bookmark-button'
 

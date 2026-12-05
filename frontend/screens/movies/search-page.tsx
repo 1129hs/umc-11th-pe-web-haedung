@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState, type SubmitEvent } from "react";
-import { searchMovies } from "../../api/movies/search-movies";
+import { searchMovies } from "../../apis/movies/search-movies";
 import { BookmarkButton } from "../../components/bookmark-button";
 import { cn } from "../../utils/cn";
 

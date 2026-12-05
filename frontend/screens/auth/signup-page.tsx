@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useState, type SubmitEvent } from "react";
-import { checkEmailDuplicate } from "../../api/members/check-email-duplicate";
-import { checkNicknameDuplicate } from "../../api/members/check-nickname-duplicate";
+import { checkEmailDuplicate } from "../../apis/members/check-email-duplicate";
+import { checkNicknameDuplicate } from "../../apis/members/check-nickname-duplicate";
 import { useRedirectIfLoggedIn } from "../../hooks/use-redirect-if-logged-in";
 import { useSignupMutation } from "../../hooks/use-signup-mutation";
 import "./auth-page.css";

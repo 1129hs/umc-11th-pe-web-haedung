@@ -4,7 +4,7 @@ import { useQueries } from "@tanstack/react-query";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { getMovieDetail } from "../../api/movies/get-movie-detail";
+import { getMovieDetail } from "../../apis/movies/get-movie-detail";
 import { useAuth } from "../../auth/auth-context";
 import { useFavoritesQuery } from "../../hooks/use-favorites-query";
 import { useMeQuery } from "../../hooks/use-me-query";

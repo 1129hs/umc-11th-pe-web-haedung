@@ -1,4 +1,9 @@
+server:
+  shutdown: graceful # 종료 신호를 받으면 새 요청은 막고, 처리 중인 요청은 끝낸 뒤 내려가요
+
 spring:
+  lifecycle:
+    timeout-per-shutdown-phase: 20s # 타겟 그룹 deregistration_delay(30초)보다 짧게 둡니다
   jpa:
     open-in-view: false
 
